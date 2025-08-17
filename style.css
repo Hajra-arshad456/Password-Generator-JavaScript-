@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body, html{
+    height : 100%;
+    width: 100%;
+    
+    background-image: url("https://w0.peakpx.com/wallpaper/1000/53/HD-wallpaper-blury-background-blur-abstract-background-simple-background.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: rgb(7, 36, 100);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.main-box{
+    background: rgba(255, 255, 255, 0.1); 
+    color: white;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);  
+    /* -webkit-backdrop-filter: blur(10px); Safari support */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    width: 400px;
+    height: 400px;
+    padding: 20px;
+}
+button{
+    padding: 10px;
+    border-radius: 6px;
+   color:rgb(7, 36, 100);
+}
+button:hover{
+    background-color:rgb(62, 86, 138);
+    color:white;
+}
+input{
+    color: rgb(7, 36, 100);
+    border-radius: 6px;
+}
